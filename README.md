@@ -2,7 +2,8 @@
 
 Arduino Uno–based smart car parking monitor. Four IR slot sensors track which parking spaces are occupied; a 16×2 I2C LCD shows the first available slot or a "FULL" message. A servo-controlled barrier gate opens automatically when a car approaches the entry IR sensor and closes after a configurable timeout.
 
-![Schematic](schematic/schematic.png)
+![Schematic](schematic/Car_Parking_System.jpg)
+![Schematic](schematic/Car_Parking_System%20(2).jpg)
 
 ---
 
