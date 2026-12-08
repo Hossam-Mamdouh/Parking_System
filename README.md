@@ -40,6 +40,10 @@ An Arduino Uno parking-lot monitor and entry barrier prototype. Four infrared (I
 
 See the wiring diagrams in [`schematic/`](schematic/).
 
+![Car parking system schematic](schematic/Car_Parking_System.jpg)
+
+![Car parking system schematic, alternate view](<schematic/Car_Parking_System (2).jpg>)
+
 ## Build and upload
 
 1. Install [PlatformIO Core](https://docs.platformio.org/en/latest/core/installation/index.html), or install the PlatformIO IDE extension for Visual Studio Code.
